@@ -1,0 +1,25 @@
+# Runtime logs, live telemetry, and temporary pointer files
+*.log
+reflex2_status.txt
+reflex2_status.txt.tmp
+reflex2_runtime_dir.txt
+ngx_logs/
+
+# MSVC build intermediates
+build_obj/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+
+# Self-contained release binaries (bin/d3d11_proxy.dll, bin/vulkan_proxy.dll,
+# and dll/nvngx_latewarp.dll) are intentionally NOT ignored so the folder works
+# out of the box when cloned or downloaded.
